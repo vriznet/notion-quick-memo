@@ -1,0 +1,9 @@
+node_modules
+dist
+target
+src-tauri/gen/apple/build
+src-tauri/gen/apple/Externals
+*.xcuserstate
+xcuserdata
+.env
+.DS_Store

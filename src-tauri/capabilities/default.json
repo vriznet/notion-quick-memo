@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Default permissions for Notion Quick Memo",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

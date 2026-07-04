@@ -1,0 +1,480 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0180DC3033D57A9B7FF556A6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A0E2296DE4322C6539567EB9 /* Assets.xcassets */; };
+		0688C98F798A56A689A7FC61 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 712F9F2911A098F8E91F9377 /* QuartzCore.framework */; };
+		1B64EB8733F6C5190631996D /* libapp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 784FC3449FD12FCA15DE9C20 /* libapp.a */; };
+		2CAE6BE31C8392083E82C80D /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A66F0AEAB37FA0AD9E326B4 /* MetalKit.framework */; };
+		5590AEF61C7652C437440314 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B1DBBC3BD5E38033195AAA71 /* CoreGraphics.framework */; };
+		7B56411CFC4235AEF3E18769 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0FA5154EA1ECC43E95A4EE5C /* LaunchScreen.storyboard */; };
+		7B95EC2E2AFB6ADA2D877548 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 307A8C245C0BB8769D1B8C9E /* Security.framework */; };
+		9F91718775F6A3B8B6DB03B6 /* assets in Resources */ = {isa = PBXBuildFile; fileRef = 816908CD99B5B9D5C660AAF7 /* assets */; };
+		A19FFDB92419C9566EAA06DD /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 28CFF77899E93ACB3AAB14B8 /* Metal.framework */; };
+		BFC1B2B1E2FACCB0D1592E76 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2B6D0AA84C53A0B91DB83761 /* UIKit.framework */; };
+		D75901FD4BA8A9B9C2A21262 /* main.mm in Sources */ = {isa = PBXBuildFile; fileRef = 5261F138A33F807F711E9F5E /* main.mm */; };
+		EBFACA5F988323E3887E8C01 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C855B396B9404E0D5F56D4A0 /* WebKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0FA5154EA1ECC43E95A4EE5C /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		28CFF77899E93ACB3AAB14B8 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		2A1E9EBB45693520A6315819 /* bindings.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = bindings.h; sourceTree = "<group>"; };
+		2B6D0AA84C53A0B91DB83761 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		307A8C245C0BB8769D1B8C9E /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		35FCBA48569FB94EF9485997 /* main.rs */ = {isa = PBXFileReference; lastKnownFileType = text; path = main.rs; sourceTree = "<group>"; };
+		3A7639A3FED0C43374A77C60 /* notion-quick-memo_iOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "notion-quick-memo_iOS.entitlements"; sourceTree = "<group>"; };
+		47003165DC8DAE2F45A7B416 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5261F138A33F807F711E9F5E /* main.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = main.mm; sourceTree = "<group>"; };
+		6A66F0AEAB37FA0AD9E326B4 /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
+		712F9F2911A098F8E91F9377 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		784FC3449FD12FCA15DE9C20 /* libapp.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libapp.a; sourceTree = "<group>"; };
+		816908CD99B5B9D5C660AAF7 /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = assets; sourceTree = SOURCE_ROOT; };
+		A0E2296DE4322C6539567EB9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B1DBBC3BD5E38033195AAA71 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		C855B396B9404E0D5F56D4A0 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		D8FF715D0EA5120BAC9E7164 /* lib.rs */ = {isa = PBXFileReference; lastKnownFileType = text; path = lib.rs; sourceTree = "<group>"; };
+		E2ED16DFF681A7C71DC04AFD /* Notion Quick Memo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Notion Quick Memo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2E425B8F1C73AB65AE1B09E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B64EB8733F6C5190631996D /* libapp.a in Frameworks */,
+				5590AEF61C7652C437440314 /* CoreGraphics.framework in Frameworks */,
+				A19FFDB92419C9566EAA06DD /* Metal.framework in Frameworks */,
+				2CAE6BE31C8392083E82C80D /* MetalKit.framework in Frameworks */,
+				0688C98F798A56A689A7FC61 /* QuartzCore.framework in Frameworks */,
+				7B95EC2E2AFB6ADA2D877548 /* Security.framework in Frameworks */,
+				BFC1B2B1E2FACCB0D1592E76 /* UIKit.framework in Frameworks */,
+				EBFACA5F988323E3887E8C01 /* WebKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1568593F2E3EA4159B1A3CFB /* src */ = {
+			isa = PBXGroup;
+			children = (
+				D8FF715D0EA5120BAC9E7164 /* lib.rs */,
+				35FCBA48569FB94EF9485997 /* main.rs */,
+			);
+			name = src;
+			path = ../../src;
+			sourceTree = "<group>";
+		};
+		21AA8FAD5240E212C5F144CE /* Externals */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Externals;
+			sourceTree = "<group>";
+		};
+		325951CB06A4A258037B5255 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B1DBBC3BD5E38033195AAA71 /* CoreGraphics.framework */,
+				784FC3449FD12FCA15DE9C20 /* libapp.a */,
+				28CFF77899E93ACB3AAB14B8 /* Metal.framework */,
+				6A66F0AEAB37FA0AD9E326B4 /* MetalKit.framework */,
+				712F9F2911A098F8E91F9377 /* QuartzCore.framework */,
+				307A8C245C0BB8769D1B8C9E /* Security.framework */,
+				2B6D0AA84C53A0B91DB83761 /* UIKit.framework */,
+				C855B396B9404E0D5F56D4A0 /* WebKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		3F56D4A4C50BA858F376290B = {
+			isa = PBXGroup;
+			children = (
+				816908CD99B5B9D5C660AAF7 /* assets */,
+				A0E2296DE4322C6539567EB9 /* Assets.xcassets */,
+				0FA5154EA1ECC43E95A4EE5C /* LaunchScreen.storyboard */,
+				21AA8FAD5240E212C5F144CE /* Externals */,
+				9A3C3DC2B9A2A01F2BD8AC7A /* notion-quick-memo_iOS */,
+				71DD37313E17EC48091A13F3 /* Sources */,
+				1568593F2E3EA4159B1A3CFB /* src */,
+				325951CB06A4A258037B5255 /* Frameworks */,
+				8863610D5ACE4E2321F7F9C8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		50C4097EE120C55DB280B8D9 /* notion-quick-memo */ = {
+			isa = PBXGroup;
+			children = (
+				5261F138A33F807F711E9F5E /* main.mm */,
+				6EA55E556CE62CB1B2B7876D /* bindings */,
+			);
+			path = "notion-quick-memo";
+			sourceTree = "<group>";
+		};
+		6EA55E556CE62CB1B2B7876D /* bindings */ = {
+			isa = PBXGroup;
+			children = (
+				2A1E9EBB45693520A6315819 /* bindings.h */,
+			);
+			path = bindings;
+			sourceTree = "<group>";
+		};
+		71DD37313E17EC48091A13F3 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				50C4097EE120C55DB280B8D9 /* notion-quick-memo */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		8863610D5ACE4E2321F7F9C8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E2ED16DFF681A7C71DC04AFD /* Notion Quick Memo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9A3C3DC2B9A2A01F2BD8AC7A /* notion-quick-memo_iOS */ = {
+			isa = PBXGroup;
+			children = (
+				47003165DC8DAE2F45A7B416 /* Info.plist */,
+				3A7639A3FED0C43374A77C60 /* notion-quick-memo_iOS.entitlements */,
+			);
+			path = "notion-quick-memo_iOS";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C2BB6D1BD30502E4B7465F84 /* notion-quick-memo_iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CC5D8E10D93CCD9C4CB5A2A /* Build configuration list for PBXNativeTarget "notion-quick-memo_iOS" */;
+			buildPhases = (
+				57490C4D7E5D6CD1B3677221 /* Build Rust Code */,
+				CE939107CF147642C358E6C7 /* Sources */,
+				5F9E67D2C7D22EBC32BF1261 /* Resources */,
+				2E425B8F1C73AB65AE1B09E8 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "notion-quick-memo_iOS";
+			packageProductDependencies = (
+			);
+			productName = "notion-quick-memo_iOS";
+			productReference = E2ED16DFF681A7C71DC04AFD /* Notion Quick Memo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		26E5095AB694F6155F2B1CF9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = D8A55B97B90F97A14616D199 /* Build configuration list for PBXProject "notion-quick-memo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 3F56D4A4C50BA858F376290B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8863610D5ACE4E2321F7F9C8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C2BB6D1BD30502E4B7465F84 /* notion-quick-memo_iOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5F9E67D2C7D22EBC32BF1261 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0180DC3033D57A9B7FF556A6 /* Assets.xcassets in Resources */,
+				7B56411CFC4235AEF3E18769 /* LaunchScreen.storyboard in Resources */,
+				9F91718775F6A3B8B6DB03B6 /* assets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		57490C4D7E5D6CD1B3677221 /* Build Rust Code */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Build Rust Code";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/Externals/x86_64/${CONFIGURATION}/libapp.a",
+				"$(SRCROOT)/Externals/arm64/${CONFIGURATION}/libapp.a",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "npm run -- tauri ios xcode-script -v --platform ${PLATFORM_DISPLAY_NAME:?} --sdk-root ${SDKROOT:?} --framework-search-paths \"${FRAMEWORK_SEARCH_PATHS:?}\" --header-search-paths \"${HEADER_SEARCH_PATHS:?}\" --gcc-preprocessor-definitions \"${GCC_PREPROCESSOR_DEFINITIONS:-}\" --configuration ${CONFIGURATION:?} ${FORCE_COLOR} ${ARCHS:?}";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CE939107CF147642C358E6C7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D75901FD4BA8A9B9C2A21262 /* main.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		10A135E60E36453AA60BCF97 /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = debug;
+		};
+		265E0C768948FAFA303DA513 /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = release;
+		};
+		AD5024FE0424AEB9B4D15440 /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "notion-quick-memo_iOS/notion-quick-memo_iOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 9CJZ8DZ7Y4;
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = x86_64;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_FILE = "notion-quick-memo_iOS/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LIBRARY_SEARCH_PATHS[arch=arm64]" = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Externals/arm64/$(CONFIGURATION)",
+					"$(SDKROOT)/usr/lib/swift",
+					"$(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME)",
+					"$(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)",
+				);
+				"LIBRARY_SEARCH_PATHS[arch=x86_64]" = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Externals/x86_64/$(CONFIGURATION)",
+					"$(SDKROOT)/usr/lib/swift",
+					"$(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME)",
+					"$(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vriznet.notionquickmemo;
+				PRODUCT_NAME = "Notion Quick Memo";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALID_ARCHS = arm64;
+			};
+			name = debug;
+		};
+		CC62DC4FDFFB89BCA682B416 /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "notion-quick-memo_iOS/notion-quick-memo_iOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 9CJZ8DZ7Y4;
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = x86_64;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_FILE = "notion-quick-memo_iOS/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LIBRARY_SEARCH_PATHS[arch=arm64]" = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Externals/arm64/$(CONFIGURATION)",
+					"$(SDKROOT)/usr/lib/swift",
+					"$(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME)",
+					"$(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)",
+				);
+				"LIBRARY_SEARCH_PATHS[arch=x86_64]" = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Externals/x86_64/$(CONFIGURATION)",
+					"$(SDKROOT)/usr/lib/swift",
+					"$(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME)",
+					"$(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vriznet.notionquickmemo;
+				PRODUCT_NAME = "Notion Quick Memo";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALID_ARCHS = arm64;
+			};
+			name = release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4CC5D8E10D93CCD9C4CB5A2A /* Build configuration list for PBXNativeTarget "notion-quick-memo_iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD5024FE0424AEB9B4D15440 /* debug */,
+				CC62DC4FDFFB89BCA682B416 /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = debug;
+		};
+		D8A55B97B90F97A14616D199 /* Build configuration list for PBXProject "notion-quick-memo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10A135E60E36453AA60BCF97 /* debug */,
+				265E0C768948FAFA303DA513 /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 26E5095AB694F6155F2B1CF9 /* Project object */;
+}
