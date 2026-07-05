@@ -27,7 +27,7 @@ The same codebase also has an iOS target. On iOS, open **Set** in the app and en
 4. Fill in `.env`:
 
    ```sh
-   NOTION_API_KEY=secret_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+   NOTION_API_KEY=your_notion_api_key_here
    NOTION_DATABASE_ID=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
    ```
 

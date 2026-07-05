@@ -130,7 +130,7 @@ function App() {
               <input
                 value={settings.databaseId}
                 onChange={(event) => updateSetting("databaseId", event.target.value)}
-                placeholder="4f98e6be-..."
+                placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
               />
             </label>
 
@@ -139,7 +139,7 @@ function App() {
               <input
                 value={settings.dataSourceId}
                 onChange={(event) => updateSetting("dataSourceId", event.target.value)}
-                placeholder="f6dbef88-..."
+                placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
               />
             </label>
           </section>
